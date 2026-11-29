@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Preguntas frecuentes, tabla comparativa integrada con Google Sheets, galería de videos de YouTube y galería de setups en Bolivia.">
+  <title>Recursos y Galería | AndesGear Bolivia</title>
+  <link rel="icon" type="image/jpeg" href="img/logoweb.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-ag py-2" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand brand-mark" href="index.html">
+          <img src="img/logoweb.jpg" alt="Logo AndesGear" width="28" height="28">
+          <span>AndesGear</span>
+          <span class="brand-badge">BO</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="recursos.html">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section pb-4">
+      <div class="container hero-fade">
+        <span class="hero-eyebrow mb-1">Centro de consulta</span>
+        <h1 class="page-title fw-bold mb-2">Recursos, Tabla en Google Sheets y Galería</h1>
+        <p class="text-secondary mb-0">
+          Dudas frecuentes, tabla comparativa conectada con Google Sheets y comparativas en video de YouTube.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-4">
+      <div class="container">
+        <div class="row g-4 reveal">
+          <div class="col-lg-12">
+            <h2 class="h5 fw-bold mb-3">Preguntas frecuentes</h2>
+            <div class="accordion accordion-ag" id="faqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">
+                    1. ¿Realmente necesito un mouse de 8000 Hz o basta con 1000 Hz?
+                  </button>
+                </h3>
+                <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary small">
+                    Un polling rate de <strong>1000 Hz (1 ms)</strong> es suficiente para monitores de 60 Hz a 165 Hz y cuida la batería. Los modos de 4000 Hz y 8000 Hz solo se aprovechan con monitores de 240 Hz o superiores.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">
+                    2. ¿Qué diferencia hay entre switches mecánicos y magnéticos (Hall Effect)?
+                  </button>
+                </h3>
+                <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary small">
+                    Los mecánicos tradicionales tienen un punto fijo de activación cercano a 2.0 mm. Los magnéticos como el <strong>Wooting 60HE+</strong> miden la distancia del imán y permiten <em>Rapid Trigger</em> con reinicio en 0.1 mm.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree" aria-expanded="false" aria-controls="faqThree">
+                    3. ¿En qué se diferencia un mando Hall Effect (GameSir) de un DualSense?
+                  </button>
+                </h3>
+                <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary small">
+                    El <strong>GameSir Nova Lite</strong> usa sensores magnéticos en las palancas para evitar el desgaste (<em>drift</em>) en PC a bajo costo, mientras que el <strong>DualSense</strong> ofrece vibración háptica y gatillos adaptativos en PS5 y juegos compatibles.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqFour" aria-expanded="false" aria-controls="faqFour">
+                    4. ¿Conviene más PS5 Slim o armar una PC con RX 7600 en Bolivia?
+                  </button>
+                </h3>
+                <div id="faqFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary small">
+                    La <strong>PS5 Slim</strong> simplifica enchufar y jugar en TV 4K sin preocuparse por drivers; una PC con <strong>Ryzen 5 5600 + RX 7600</strong> cuesta similar o un poco más con periféricos, pero evita pagar suscripción online y sirve para estudios o trabajo.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqFive" aria-expanded="false" aria-controls="faqFive">
+                    5. ¿Cómo evitar imitaciones al comprar periféricos o mandos en Bolivia?
+                  </button>
+                </h3>
+                <div id="faqFive" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-secondary small">
+                    Verifica siempre el número de serie en el software oficial (Logitech G HUB, Razer Synapse, DualSense firmware updater) y exige factura o garantía escrita en tiendas establecidas.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4">
+      <div class="container">
+        <div class="surface-card p-4 reveal">
+          <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3 mb-3">
+            <div>
+              <span class="hero-eyebrow">Integración Google Sheets</span>
+              <h2 class="h4 fw-bold mt-1 mb-1">Tabla Comparativa: Calidad-Precio vs. Calidad Pura</h2>
+              <p class="text-secondary small mb-0">
+                Precios referenciales en Bolivianos (Bs.) y disponibilidad en Bolivia desde Google Sheets.
+              </p>
+            </div>
+            <a href="https://docs.google.com/spreadsheets/d/1P2Xwfh8AeNQuK6ISsRGc_ZDIfe-zUQg4MHGcdEYiQM4/edit" target="_blank" rel="noopener" class="btn btn-sm btn-ag-secondary align-self-start align-self-sm-center">
+              <i class="bi bi-table me-1"></i>Tabla
+            </a>
+          </div>
+
+          <div class="ratio ratio-16x9 rounded-3 overflow-hidden border">
+            <iframe
+              id="googleSheetsIframe"
+              title="Tabla comparativa en Google Sheets"
+              src="https://docs.google.com/spreadsheets/d/1P2Xwfh8AeNQuK6ISsRGc_ZDIfe-zUQg4MHGcdEYiQM4/htmlembed?widget=true&headers=false"
+              loading="lazy">
+            </iframe>
+          </div>
+          <p class="text-secondary small mt-2 mb-0">
+            Si aún no visualizas la hoja aquí, abre el enlace <strong>Tabla</strong> y configúrala en Google Sheets como <strong>Cualquier persona con el enlace (Lector)</strong> o <strong>Publicar en la web</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4">
+      <div class="container">
+        <div class="mb-4">
+          <span class="hero-eyebrow">Comparativas en video</span>
+          <h2 class="h4 fw-bold mt-1 mb-1">Galería de Videos de YouTube</h2>
+          <p class="text-secondary small mb-0">
+            Comparativas directas entre mouse, teclados, gráficas de PC, PS5 y mandos en español.
+          </p>
+        </div>
+
+        <div id="youtubeLocalNotice" class="alert alert-secondary d-none small mb-4" role="alert">
+          <i class="bi bi-info-circle me-2"></i>
+          Estás abriendo el sitio directamente desde un archivo local (<code>file://</code>). YouTube restringe reproductores sin servidor HTTP (Error 153), por lo que mostramos las miniaturas con acceso directo. Al publicar en <strong>Netlify / GitHub Pages</strong> o abrir con <strong>Live Server</strong>, los videos se reproducen directamente aquí.
+        </div>
+
+        <div class="row g-4 reveal">
+          <div class="col-md-6 col-lg-4 holo-perspective">
+            <article class="surface-card holo-card overflow-hidden h-100 d-flex flex-column" data-tilt-max="16">
+              <div class="holo-glare"></div>
+              <div class="yt-embed-box" data-yt-id="rFO1Di_KNLg" data-yt-title="RTX 4060 vs PS5 Pro">
+                <iframe src="https://www.youtube.com/embed/rFO1Di_KNLg" title="RTX 4060 vs PS5 Pro" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="p-3 d-flex flex-column flex-grow-1">
+                <span class="badge badge-calidad-pura align-self-start mb-2">PS5 vs PC</span>
+                <h3 class="h6 fw-bold mb-1">RTX 4060 vs PS5 Pro</h3>
+                <p class="text-secondary small mb-3 flex-grow-1">Comparación de potencia gráfica, reescalado PSSR vs DLSS y costo beneficio.</p>
+                <a href="https://www.youtube.com/watch?v=rFO1Di_KNLg" target="_blank" rel="noopener" class="btn btn-sm btn-ag-secondary align-self-start">
+                  <i class="bi bi-youtube me-1"></i>Ver en YouTube
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 holo-perspective">
+            <article class="surface-card holo-card overflow-hidden h-100 d-flex flex-column" data-tilt-max="16">
+              <div class="holo-glare"></div>
+              <div class="yt-embed-box" data-yt-id="TG7GjmYC5MA" data-yt-title="RX 7600 vs RTX 4060">
+                <iframe src="https://www.youtube.com/embed/TG7GjmYC5MA" title="Comparativa AMD RX 7600 vs NVIDIA RTX 4060" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="p-3 d-flex flex-column flex-grow-1">
+                <span class="badge badge-calidad-precio align-self-start mb-2">Componentes PC</span>
+                <h3 class="h6 fw-bold mb-1">RX 7600 vs RTX 4060</h3>
+                <p class="text-secondary small mb-3 flex-grow-1">Comparativa de tarjetas gráficas calidad-precio para jugar en 1080p.</p>
+                <a href="https://www.youtube.com/watch?v=TG7GjmYC5MA" target="_blank" rel="noopener" class="btn btn-sm btn-ag-secondary align-self-start">
+                  <i class="bi bi-youtube me-1"></i>Ver en YouTube
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 holo-perspective">
+            <article class="surface-card holo-card overflow-hidden h-100 d-flex flex-column" data-tilt-max="16">
+              <div class="holo-glare"></div>
+              <div class="yt-embed-box" data-yt-id="aXW-WI7Z-3c" data-yt-title="GameSir vs DualSense">
+                <iframe src="https://www.youtube.com/embed/aXW-WI7Z-3c" title="Comparativa de mandos GameSir vs DualSense" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="p-3 d-flex flex-column flex-grow-1">
+                <span class="badge badge-calidad-precio align-self-start mb-2">Mandos</span>
+                <h3 class="h6 fw-bold mb-1">GameSir vs DualSense</h3>
+                <p class="text-secondary small mb-3 flex-grow-1">Análisis comparativo de latencia, joysticks magnéticos y ergonomía en PC.</p>
+                <a href="https://www.youtube.com/watch?v=aXW-WI7Z-3c" target="_blank" rel="noopener" class="btn btn-sm btn-ag-secondary align-self-start">
+                  <i class="bi bi-youtube me-1"></i>Ver en YouTube
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 holo-perspective">
+            <article class="surface-card holo-card overflow-hidden h-100 d-flex flex-column" data-tilt-max="16">
+              <div class="holo-glare"></div>
+              <div class="yt-embed-box" data-yt-id="7DhU_rrKxn0" data-yt-title="Superlight 2 vs Viper V3 Pro">
+                <iframe src="https://www.youtube.com/embed/7DhU_rrKxn0" title="Superlight 2 vs Razer Viper V3 Pro" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="p-3 d-flex flex-column flex-grow-1">
+                <span class="badge badge-calidad-pura align-self-start mb-2">Mouse Esports</span>
+                <h3 class="h6 fw-bold mb-1">Superlight 2 vs Viper V3 Pro</h3>
+                <p class="text-secondary small mb-3 flex-grow-1">Duelo directo entre los dos ratones inalámbricos tope de gama.</p>
+                <a href="https://www.youtube.com/watch?v=7DhU_rrKxn0" target="_blank" rel="noopener" class="btn btn-sm btn-ag-secondary align-self-start">
+                  <i class="bi bi-youtube me-1"></i>Ver en YouTube
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 holo-perspective">
+            <article class="surface-card holo-card overflow-hidden h-100 d-flex flex-column" data-tilt-max="16">
+              <div class="holo-glare"></div>
+              <div class="yt-embed-box" data-yt-id="Ndil2fr6hXs" data-yt-title="Teclado Mecánico vs Magnético">
+                <iframe src="https://www.youtube.com/embed/Ndil2fr6hXs" title="Comparativa teclados mecánicos vs magnéticos" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="p-3 d-flex flex-column flex-grow-1">
+                <span class="badge badge-calidad-precio align-self-start mb-2">Teclados</span>
+                <h3 class="h6 fw-bold mb-1">Teclado Mecánico vs Magnético</h3>
+                <p class="text-secondary small mb-3 flex-grow-1">Sonido, escritura y ventaja real del Rapid Trigger frente a switches clásicos.</p>
+                <a href="https://www.youtube.com/watch?v=Ndil2fr6hXs" target="_blank" rel="noopener" class="btn btn-sm btn-ag-secondary align-self-start">
+                  <i class="bi bi-youtube me-1"></i>Ver en YouTube
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 holo-perspective">
+            <article class="surface-card holo-card overflow-hidden h-100 d-flex flex-column" data-tilt-max="16">
+              <div class="holo-glare"></div>
+              <div class="yt-embed-box" data-yt-id="CCZoH4UA4o8" data-yt-title="Mejores Mandos Calidad-Precio">
+                <iframe src="https://www.youtube.com/embed/CCZoH4UA4o8" title="Comparativa mejores mandos calidad-precio para PC" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="p-3 d-flex flex-column flex-grow-1">
+                <span class="badge badge-calidad-precio align-self-start mb-2">Mandos</span>
+                <h3 class="h6 fw-bold mb-1">Mejores Mandos Calidad-Precio</h3>
+                <p class="text-secondary small mb-3 flex-grow-1">Comparación de controles económicos con conectividad 2.4 GHz y Bluetooth.</p>
+                <a href="https://www.youtube.com/watch?v=CCZoH4UA4o8" target="_blank" rel="noopener" class="btn btn-sm btn-ag-secondary align-self-start">
+                  <i class="bi bi-youtube me-1"></i>Ver en YouTube
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-2">
+          <div>
+            <span class="hero-eyebrow">Galería visual</span>
+            <h2 class="h4 fw-bold mb-0">Setups e infografía de referencia</h2>
+          </div>
+          <p class="text-secondary small mb-0">Haz clic en cualquier tarjeta para ampliar.</p>
+        </div>
+
+        <div class="row g-4 reveal">
+          <div class="col-md-4 holo-perspective">
+            <article class="gallery-card holo-card h-100" data-tilt-max="22" data-gallery-item data-gallery-img="img/galeria-1.jpg" data-gallery-title="Setup Calidad-Precio Universitario (Bs. 1.350)" data-gallery-desc="Combinación equilibrada con Logitech G305, Aula F75 y HyperX Cloud III pensada para escritorios compactos en Bolivia.">
+              <div class="holo-glare"></div>
+              <img src="img/galeria-1.jpg" alt="Setup Calidad-Precio universitario en Bolivia">
+              <div class="p-3">
+                <h3 class="h6 fw-bold mb-1">Combo Calidad-Precio Bs. 1.350</h3>
+                <p class="text-secondary small mb-0">Escritorio compacto para estudio y juego</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 holo-perspective">
+            <article class="gallery-card holo-card h-100" data-tilt-max="22" data-gallery-item data-gallery-img="img/galeria-2.jpg" data-gallery-title="Setup Competitivo Calidad Pura (Esports)" data-gallery-desc="Equipamiento profesional con Logitech G Pro X Superlight 2, Wooting 60HE+ y mousepad Artisan Ninja FX Zero Soft.">
+              <div class="holo-glare"></div>
+              <img src="img/galeria-2.jpg" alt="Setup competitivo Calidad Pura esports">
+              <div class="p-3">
+                <h3 class="h6 fw-bold mb-1">Combo Calidad Pura Esports</h3>
+                <p class="text-secondary small mb-0">Orientado a FPS y torneos competitivos</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4 holo-perspective">
+            <article class="gallery-card holo-card h-100" data-tilt-max="22" data-gallery-item data-gallery-img="img/galeria-3.jpg" data-gallery-title="Infografía: Tienda Local vs Courier en Bolivia" data-gallery-desc="Comparativa visual sobre garantía física inmediata en el país frente a costos de importación para hardware especializado.">
+              <div class="holo-glare"></div>
+              <img src="img/galeria-3.jpg" alt="Infografía de compra en tienda local vs courier en Bolivia">
+              <div class="p-3">
+                <h3 class="h6 fw-bold mb-1">Tienda Local vs. Courier en Bolivia</h3>
+                <p class="text-secondary small mb-0">Guía visual de garantía y costos</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5 fw-bold" id="galleryModalTitle">Vista ampliada</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <img id="galleryModalImg" src="img/galeria-1.jpg" alt="Vista ampliada" class="img-fluid rounded-3 mb-3 w-100 border">
+          <p id="galleryModalDesc" class="text-secondary small mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer-ag mt-auto">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="brand-mark mb-2">
+            <img src="img/logoweb.jpg" alt="Logo AndesGear" width="22" height="22">
+            <span>AndesGear Bolivia</span>
+          </div>
+          <p class="text-secondary small mb-0">
+            Guía independiente de periféricos gaming, hardware de PC, PS5 y mandos adaptada al mercado boliviano.
+          </p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 fw-semibold mb-2">Navegación</h4>
+          <ul class="list-unstyled small d-grid gap-1 mb-0">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h4 class="h6 fw-semibold mb-2">Contacto directo</h4>
+          <p class="text-secondary small mb-1">arielbustillos805@gmail.com</p>
+          <p class="text-secondary small mb-0"><a href="https://wa.me/59169907144" target="_blank" rel="noopener">WhatsApp: +591 69907144</a></p>
+        </div>
+      </div>
+      <hr class="my-4">
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center small text-secondary gap-2">
+        <span>AndesGear Bolivia 2026</span>
+        <span>Precios referenciales en Bolivianos (Bs.)</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTopBtn" type="button" class="btn btn-ag-primary back-to-top" aria-label="Volver arriba">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

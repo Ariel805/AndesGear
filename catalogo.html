@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo ampliado en Bolivia: periféricos gaming, componentes de PC, consolas PS5 y mandos calidad-precio y calidad pura con cotizador en Bs.">
+  <title>Catálogo | AndesGear Bolivia</title>
+  <link rel="icon" type="image/jpeg" href="img/logoweb.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-ag py-2" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand brand-mark" href="index.html">
+          <img src="img/logoweb.jpg" alt="Logo AndesGear" width="28" height="28">
+          <span>AndesGear</span>
+          <span class="brand-badge">BO</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="catalogo.html">Catálogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="recursos.html">Recursos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section pb-4">
+      <div class="container">
+        <div class="mb-4 hero-fade">
+          <span class="hero-eyebrow mb-1">Selección 2026</span>
+          <h1 class="page-title fw-bold mb-2">Catálogo de Periféricos, PC, PS5 y Mandos</h1>
+          <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+            <p class="text-secondary mb-0">
+              Filtra por categoría o gama (Calidad-Precio vs. Calidad Pura), abre las especificaciones completas y arma tu presupuesto en Bolivianos.
+            </p>
+            <a href="#setupQuoterBox" class="btn btn-sm btn-ag-secondary d-xl-none align-self-start">
+              <i class="bi bi-calculator me-1"></i>Ir al cotizador
+            </a>
+          </div>
+        </div>
+
+        <div class="banner-slot banner-slot-wide mb-4 hero-fade">
+          <img src="img/bannercatalogo.jpg" alt="Banner de selección 2026 AndesGear Bolivia">
+        </div>
+
+        <div class="surface-card p-3 p-md-4 reveal">
+          <div class="row g-3 align-items-center">
+            <div class="col-lg-8">
+              <div class="d-flex flex-wrap gap-2 filter-scroll-mobile" role="group" aria-label="Filtrar por categoría">
+                <button type="button" class="btn btn-sm btn-ag-secondary filter-pill active" data-filter-category="todos">Todos</button>
+                <button type="button" class="btn btn-sm btn-ag-secondary filter-pill" data-filter-category="mouse">Mouse</button>
+                <button type="button" class="btn btn-sm btn-ag-secondary filter-pill" data-filter-category="teclado">Teclados</button>
+                <button type="button" class="btn btn-sm btn-ag-secondary filter-pill" data-filter-category="audifonos">Audífonos</button>
+                <button type="button" class="btn btn-sm btn-ag-secondary filter-pill" data-filter-category="mousepad">Mousepads</button>
+                <button type="button" class="btn btn-sm btn-ag-secondary filter-pill" data-filter-category="componentes">Componentes PC</button>
+                <button type="button" class="btn btn-sm btn-ag-secondary filter-pill" data-filter-category="ps5">PS5</button>
+                <button type="button" class="btn btn-sm btn-ag-secondary filter-pill" data-filter-category="mandos">Mandos</button>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="d-flex flex-wrap gap-2 justify-content-lg-end" role="group" aria-label="Filtrar por gama">
+                <button type="button" class="btn btn-sm btn-ag-secondary tier-filter-pill active" data-filter-tier="todas">Todas</button>
+                <button type="button" class="btn btn-sm btn-ag-secondary tier-filter-pill" data-filter-tier="calidad-precio">Calidad-Precio</button>
+                <button type="button" class="btn btn-sm btn-ag-secondary tier-filter-pill" data-filter-tier="calidad-pura">Calidad Pura</button>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="input-group input-group-sm">
+                <span class="input-group-text"><i class="bi bi-search"></i></span>
+                <input id="catalogSearch" type="search" class="form-control" placeholder="Buscar por modelo, Ryzen, RTX, PS5, mando o sensor...">
+              </div>
+            </div>
+            <div class="col-md-4">
+              <select id="catalogSort" class="form-select form-select-sm" aria-label="Ordenar productos">
+                <option value="destacados">Orden: Destacados</option>
+                <option value="precio-asc">Precio: Menor a Mayor (Bs.)</option>
+                <option value="precio-desc">Precio: Mayor a Menor (Bs.)</option>
+              </select>
+            </div>
+            <div class="col-md-2 d-grid">
+              <button id="resetCatalogFilters" type="button" class="btn btn-sm btn-ag-secondary">Limpiar</button>
+            </div>
+          </div>
+          <div class="mt-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
+            <small id="catalogCount" class="text-secondary">19 productos mostrados</small>
+            <div id="quoterFeedback" class="badge text-bg-dark d-none"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-xl-8">
+            <div id="catalogEmptyState" class="alert alert-secondary d-none" role="alert">
+              No hay productos que coincidan con tu búsqueda actual.
+            </div>
+
+            <div id="catalogGrid" class="row g-4">
+              <div class="col-md-6 catalog-item holo-perspective" data-category="mouse" data-tier="calidad-precio" data-price="460" data-order="1">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-atk-r1.avif" alt="ATK VXE Dragonfly R1 Pro">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-precio">Calidad-Precio</span>
+                      <small class="text-secondary">Mouse</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">ATK VXE Dragonfly R1 Pro</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      48 gramos con sensor PAW3395 e inalámbrico 2.4G de baja latencia. Rendimiento competitivo a costo contenido.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 460</span>
+                      <small class="text-secondary">Importación / local</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="atk-r1-pro">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="atk-r1-pro">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="teclado" data-tier="calidad-precio" data-price="560" data-order="2">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-aula-f75.jpg" alt="Aula F75 Tri-Mode">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-precio">Calidad-Precio</span>
+                      <small class="text-secondary">Teclado 75%</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">Aula F75 Tri-Mode</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Montaje Gasket, switches lubrificados hot-swap y batería de 4000 mAh con triple conectividad.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 560</span>
+                      <small class="text-secondary">Cbba / SCZ / LPZ</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="aula-f75">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="aula-f75">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="componentes" data-tier="calidad-precio" data-price="2450" data-order="3">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-rx7600.jpg" alt="AMD Radeon RX 7600 8GB">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-precio">Calidad-Precio</span>
+                      <small class="text-secondary">Componente PC · GPU</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">AMD Radeon RX 7600 8GB</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Tarjeta gráfica pensada para 1080p en calidad alta/ultra con consumo moderado y compatibilidad con FSR 3.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 2.450</span>
+                      <small class="text-secondary">LPZ / SCZ / Cbba</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="rx-7600">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="rx-7600">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="ps5" data-tier="calidad-precio" data-price="4350" data-order="4">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-ps5-slim.jpg" alt="PlayStation 5 Slim 1TB">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-precio">Calidad-Precio</span>
+                      <small class="text-secondary">Consola PS5</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">PlayStation 5 Slim 1TB</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Consola compacta con SSD de 1 TB, salida 4K hasta 120 Hz y un mando DualSense incluido en caja.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 4.350</span>
+                      <small class="text-secondary">Stock nacional</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="ps5-slim">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="ps5-slim">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="mandos" data-tier="calidad-precio" data-price="270" data-order="5">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-gamesir-nova.jpg" alt="GameSir Nova Lite Hall Effect">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-precio">Calidad-Precio</span>
+                      <small class="text-secondary">Mando PC / Switch</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">GameSir Nova Lite Hall Effect</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Joysticks magnéticos sin drift, receptor 2.4 GHz, Bluetooth y estuche incluidos a precio muy accesible.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 270</span>
+                      <small class="text-secondary">Importación / local</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="gamesir-nova-lite">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="gamesir-nova-lite">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="mouse" data-tier="calidad-pura" data-price="1350" data-order="6">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-superlight2.webp" alt="Logitech G Pro X Superlight 2">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-pura">Calidad Pura</span>
+                      <small class="text-secondary">Mouse Esports</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">Logitech G Pro X Superlight 2</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Sensor HERO 2, switches óptico-mecánicos LIGHTFORCE inmunes al doble clic y hasta 95 h de autonomía.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 1.350</span>
+                      <small class="text-secondary">Garantía oficial BO</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="superlight-2">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="superlight-2">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="teclado" data-tier="calidad-pura" data-price="1780" data-order="7">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-wooting60.webp" alt="Wooting 60HE+ Magnético">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-pura">Calidad Pura</span>
+                      <small class="text-secondary">Teclado Magnético</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">Wooting 60HE+ Magnético</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Switches Hall Effect con Rapid Trigger real desde 0.1 mm para frenado inmediato en shooters competitivos.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 1.780</span>
+                      <small class="text-secondary">Pedido / Courier</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="wooting-60he">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="wooting-60he">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="componentes" data-tier="calidad-pura" data-price="5450" data-order="8">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-rtx4070s.png" alt="NVIDIA GeForce RTX 4070 Super 12GB">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-pura">Calidad Pura</span>
+                      <small class="text-secondary">Componente PC · GPU</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">NVIDIA RTX 4070 Super 12GB</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Rendimiento sólido en 1440p a altos FPS con DLSS 3.5, Ray Tracing y doble codificador AV1 para streaming.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 5.450</span>
+                      <small class="text-secondary">Importador / tienda</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="rtx-4070-super">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="rtx-4070-super">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="ps5" data-tier="calidad-pura" data-price="6850" data-order="9">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-ps5-pro.jpg" alt="PlayStation 5 Pro 2TB">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-pura">Calidad Pura</span>
+                      <small class="text-secondary">Consola PS5</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">PlayStation 5 Pro 2TB</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      GPU mejorada con reescalado PSSR, trazado de rayos superior, Wi-Fi 7 y 2 TB de almacenamiento interno.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 6.850</span>
+                      <small class="text-secondary">Bajo pedido / SCZ</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="ps5-pro">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="ps5-pro">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="mandos" data-tier="calidad-pura" data-price="1750" data-order="10">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-dualsense-edge.jpg" alt="Sony DualSense Edge">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-pura">Calidad Pura</span>
+                      <small class="text-secondary">Mando PS5 / PC</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">Sony DualSense Edge</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Módulos de stick intercambiables, palancas traseras, bloqueo de gatillos en 3 pasos y estuche rígido.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 1.750</span>
+                      <small class="text-secondary">Tienda especializada</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="dualsense-edge">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="dualsense-edge">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="componentes" data-tier="calidad-precio" data-price="980" data-order="11">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-ryzen5600.jpg" alt="AMD Ryzen 5 5600">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-precio">Calidad-Precio</span>
+                      <small class="text-secondary">Componente PC · CPU</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">AMD Ryzen 5 5600</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      6 núcleos y 12 hilos para plataforma AM4 económica con disipador incluido y excelente desempeño en esports.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 980</span>
+                      <small class="text-secondary">Stock nacional</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="ryzen-5600">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="ryzen-5600">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="componentes" data-tier="calidad-pura" data-price="3450" data-order="12">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-ryzen7800x3d.jpg" alt="AMD Ryzen 7 7800X3D">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-pura">Calidad Pura</span>
+                      <small class="text-secondary">Componente PC · CPU</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">AMD Ryzen 7 7800X3D</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      8 núcleos con tecnología 3D V-Cache de 96 MB diseñada para sostener tasas altísimas de FPS en AM5.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 3.450</span>
+                      <small class="text-secondary">Pedido / tienda</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="ryzen-7800x3d">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="ryzen-7800x3d">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="mandos" data-tier="calidad-precio" data-price="620" data-order="13">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-dualsense.webp" alt="Sony DualSense PS5">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-precio">Calidad-Precio</span>
+                      <small class="text-secondary">Mando PS5 / PC</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">Sony DualSense PS5</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Mando oficial de PlayStation 5 con vibración háptica, gatillos adaptativos y compatibilidad directa en Steam.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 620</span>
+                      <small class="text-secondary">Stock nacional</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="dualsense-ps5">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="dualsense-ps5">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="mouse" data-tier="calidad-precio" data-price="360" data-order="14">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-g305.jpg" alt="Logitech G305 Lightspeed">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-precio">Calidad-Precio</span>
+                      <small class="text-secondary">Mouse</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">Logitech G305 Lightspeed</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      El más fácil de conseguir en tiendas físicas de toda Bolivia. Sensor HERO 12K confiable y repuestos accesibles.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 360</span>
+                      <small class="text-secondary">Stock nacional</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="logitech-g305">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="logitech-g305">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="audifonos" data-tier="calidad-precio" data-price="690" data-order="15">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-cloud-3.webp" alt="HyperX Cloud III">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-precio">Calidad-Precio</span>
+                      <small class="text-secondary">Audífonos</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">HyperX Cloud III</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Diadema de aluminio resistente, drivers de 53 mm optimizados para posicionamiento y micrófono desmontable claro.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 690</span>
+                      <small class="text-secondary">Tienda local</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="hyperx-cloud-3">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="hyperx-cloud-3">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="teclado" data-tier="calidad-precio" data-price="310" data-order="16">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-k500.avif" alt="Machenike K500 B61">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-precio">Calidad-Precio</span>
+                      <small class="text-secondary">Teclado 60%</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">Machenike K500 B61</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Formato compacto con keycaps PBT, USB-C desmontable y switches intercambiables para presupuestos de entrada.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 310</span>
+                      <small class="text-secondary">Stock nacional</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="machenike-k500">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="machenike-k500">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="mouse" data-tier="calidad-pura" data-price="1420" data-order="17">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-viper-v3.jpg" alt="Razer Viper V3 Pro">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-pura">Calidad Pura</span>
+                      <small class="text-secondary">Mouse Esports</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">Razer Viper V3 Pro</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      54 gramos con sensor Focus Pro 35K Gen-2 y receptor HyperPolling de 8000 Hz incluido en caja.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 1.420</span>
+                      <small class="text-secondary">Importador autorizado</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="viper-v3-pro">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="viper-v3-pro">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="audifonos" data-tier="calidad-pura" data-price="2150" data-order="18">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-nova-pro.jpg" alt="SteelSeries Arctis Nova Pro Wireless">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-pura">Calidad Pura</span>
+                      <small class="text-secondary">Audio Inalámbrico</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">SteelSeries Arctis Nova Pro</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Doble batería intercambiable en caliente, cancelación activa de ruido y base DAC para mezclar PC y Bluetooth.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 2.150</span>
+                      <small class="text-secondary">Bajo pedido</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="arctis-nova-pro">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="arctis-nova-pro">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="col-md-6 catalog-item holo-perspective" data-category="mousepad" data-tier="calidad-pura" data-price="620" data-order="19">
+                <article class="product-card holo-card" data-tilt-max="18">
+                  <div class="holo-glare"></div>
+                  <div class="product-img-wrap">
+                    <img src="img/prod-artisan-zero.webp" alt="Artisan Ninja FX Zero Soft">
+                  </div>
+                  <div class="card-body p-4 d-flex flex-column">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <span class="badge badge-calidad-pura">Calidad Pura</span>
+                      <small class="text-secondary">Mousepad</small>
+                    </div>
+                    <h2 class="h5 fw-bold mb-2">Artisan Ninja FX Zero Soft</h2>
+                    <p class="text-secondary small mb-3 flex-grow-1">
+                      Tejido japonés de control equilibrado con espuma Poron y fricción estable en cualquier nivel de humedad.
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                      <span class="price-bs">Bs. 620</span>
+                      <small class="text-secondary">Importación directa</small>
+                    </div>
+                    <div class="d-flex gap-2">
+                      <button type="button" class="btn btn-ag-primary btn-sm flex-grow-1" data-product-detail="artisan-zero">Ver ficha</button>
+                      <button type="button" class="btn btn-ag-secondary btn-sm" data-add-quoter="artisan-zero">Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-4">
+            <aside id="setupQuoterBox" class="setup-quoter p-4 sticky-xl-top" style="top: 96px;">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2 class="h5 fw-bold mb-0">Cotizador Bolivia</h2>
+                <button id="clearQuoterBtn" type="button" class="btn btn-sm btn-ag-secondary">Vaciar</button>
+              </div>
+              <p class="text-secondary small mb-3">
+                Suma periféricos, componentes PC, PS5 o mandos para estimar tu presupuesto total con envío por departamento.
+              </p>
+
+              <div class="mb-3">
+                <label for="quoterDepartment" class="form-label small fw-semibold">Departamento</label>
+                <select id="quoterDepartment" class="form-select form-select-sm">
+                  <option value="La Paz">La Paz (Local - Bs. 0)</option>
+                  <option value="El Alto">El Alto (Bs. 10)</option>
+                  <option value="Cochabamba">Cochabamba (Encomienda - Bs. 25)</option>
+                  <option value="Santa Cruz">Santa Cruz (Encomienda - Bs. 30)</option>
+                  <option value="Oruro">Oruro (Bs. 25)</option>
+                  <option value="Potosí">Potosí (Bs. 30)</option>
+                  <option value="Chuquisaca">Chuquisaca / Sucre (Bs. 30)</option>
+                  <option value="Tarija">Tarija (Bs. 35)</option>
+                  <option value="Beni">Beni (Bs. 45)</option>
+                  <option value="Pando">Pando (Bs. 55)</option>
+                </select>
+              </div>
+
+              <ul id="quoterList" class="list-group list-group-flush mb-3"></ul>
+
+              <div class="border-top pt-3 d-grid gap-1">
+                <div class="d-flex justify-content-between small text-secondary">
+                  <span>Subtotal:</span>
+                  <strong id="quoterSubtotalBs">Bs. 0</strong>
+                </div>
+                <div class="d-flex justify-content-between small text-secondary">
+                  <span>Envío estimado:</span>
+                  <strong id="quoterShippingBs">Bs. 0</strong>
+                </div>
+                <div class="d-flex justify-content-between align-items-baseline mt-2">
+                  <span class="fw-bold">Total:</span>
+                  <span id="quoterTotalBs" class="price-bs">Bs. 0</span>
+                </div>
+                <small id="quoterUsdRef" class="text-secondary text-end">USD 0.00 referencial</small>
+              </div>
+
+              <div class="d-grid gap-2 mt-3">
+                <a href="contacto.html" class="btn btn-ag-primary">
+                  Consultar disponibilidad
+                </a>
+                <a href="https://wa.me/59169907144" target="_blank" rel="noopener" class="btn btn-outline-success btn-sm">
+                  <i class="bi bi-whatsapp me-1"></i>WhatsApp 69907144
+                </a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="productDetailModal" tabindex="-1" aria-labelledby="modalProductTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <span id="modalProductTier" class="badge mb-1">Gama</span>
+            <h2 class="modal-title h5 fw-bold" id="modalProductTitle">Detalle del Producto</h2>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row g-4 align-items-center mb-4">
+            <div class="col-md-5">
+              <img id="modalProductImg" src="img/prod-atk-r1.avif" alt="Imagen del producto" class="img-fluid rounded-3 border bg-white p-2">
+            </div>
+            <div class="col-md-7">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span id="modalProductCategory" class="badge text-bg-secondary">Categoría</span>
+                <span id="modalProductPrice" class="price-bs">Bs. 0</span>
+              </div>
+              <ul class="list-unstyled small d-grid gap-2 mb-0">
+                <li><strong>Arquitectura / Sensor:</strong> <span id="modalSpecSensor" class="text-secondary"></span></li>
+                <li><strong>Peso / Formato:</strong> <span id="modalSpecWeight" class="text-secondary"></span></li>
+                <li><strong>Conectividad:</strong> <span id="modalSpecConn" class="text-secondary"></span></li>
+                <li><strong>Switches / Extras:</strong> <span id="modalSpecSwitch" class="text-secondary"></span></li>
+                <li><strong>Energía / Cuidado:</strong> <span id="modalSpecBattery" class="text-secondary"></span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="surface-card p-3 mb-4">
+            <strong class="d-block small mb-1">Contexto en Bolivia</strong>
+            <span id="modalBoliviaTip" class="small text-secondary"></span>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <h3 class="h6 fw-bold">Puntos fuertes</h3>
+              <ul id="modalProsList" class="list-unstyled small d-grid gap-1 mb-0"></ul>
+            </div>
+            <div class="col-md-6">
+              <h3 class="h6 fw-bold">A considerar</h3>
+              <ul id="modalConsList" class="list-unstyled small d-grid gap-1 mb-0"></ul>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-ag-secondary" data-bs-dismiss="modal">Cerrar</button>
+          <button id="modalAddToQuoterBtn" type="button" class="btn btn-ag-primary">Agregar al cotizador</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer-ag mt-auto">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="brand-mark mb-2">
+            <img src="img/logoweb.jpg" alt="Logo AndesGear" width="22" height="22">
+            <span>AndesGear Bolivia</span>
+          </div>
+          <p class="text-secondary small mb-0">
+            Guía independiente de periféricos gaming, hardware de PC, PS5 y mandos adaptada al mercado boliviano.
+          </p>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 fw-semibold mb-2">Navegación</h4>
+          <ul class="list-unstyled small d-grid gap-1 mb-0">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-4">
+          <h4 class="h6 fw-semibold mb-2">Contacto directo</h4>
+          <p class="text-secondary small mb-1">arielbustillos805@gmail.com</p>
+          <p class="text-secondary small mb-0"><a href="https://wa.me/59169907144" target="_blank" rel="noopener">WhatsApp: +591 69907144</a></p>
+        </div>
+      </div>
+      <hr class="my-4">
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center small text-secondary gap-2">
+        <span>AndesGear Bolivia 2026</span>
+        <span>Precios referenciales en Bolivianos (Bs.)</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTopBtn" type="button" class="btn btn-ag-primary back-to-top" aria-label="Volver arriba">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
